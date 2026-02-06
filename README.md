@@ -1,4 +1,4 @@
-## Hi there 👋
+lost account, so uhm I'll play my alt my lost account joined date 2023, and i can know how to make avatar shading.
 
 <!--
 **stagethecat/stagethecat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
